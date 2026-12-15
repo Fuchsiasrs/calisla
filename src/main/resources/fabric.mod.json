@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "passivemobspawn",
+  "version": "${version}",
+  "name": "Passive Mob Spawn",
+  "description": "Restores configurable passive animal spawning for sparse and skyblock-style worlds.",
+  "authors": ["Original mod author: luc1fer1o", "Fabric port"],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "io.github.luc1fer1o.passivemobspawn.PassiveMobSpawnFabric"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "fabric-api": ">=0.161.2+26.2"
+  }
+}
