@@ -21,6 +21,7 @@ import net.minecraft.world.entity.animal.Animal;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.AABB;
+import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.DifficultyInstance;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -322,7 +323,8 @@ public final class PassiveMobSpawnFabric implements ModInitializer {
             EntityType<?> type,
             BlockPos spawnPos
     ) {
-        AABB area = AABB.ofSize(spawnPos.getCenter(),
+        AABB area = AABB.ofSize(
+                new Vec3(spawnPos.getX() + 0.5D, spawnPos.getY() + 0.5D, spawnPos.getZ() + 0.5D),
                 SAME_TYPE_RADIUS * 2.0D,
                 SAME_TYPE_RADIUS * 2.0D,
                 SAME_TYPE_RADIUS * 2.0D);
